@@ -1,4 +1,4 @@
-# Introduction to Playwright 1
+# Introduction to Playwright 12
 
 Hi 👋🏽!
 
